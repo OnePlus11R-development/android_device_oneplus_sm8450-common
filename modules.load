@@ -152,8 +152,6 @@ synx-driver.ko
 radio-i2c-rtc6226-qca.ko
 qcom-pon.ko
 oplus_chg.ko
-oplus_chg_v2.ko
-oplus_chg_symbol.ko
 qcom-spmi-temp-alarm.ko
 horae_shell_temp.ko
 qti-adc-tm.ko
